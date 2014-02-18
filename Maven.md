@@ -5,7 +5,6 @@ The maven repository can be accessed by adding the dependency and repo to your p
      <groupId>org.bff.javampd</groupId>
      <artifactId>javampd</artifactId>
      <version>5.0-SNAPSHOT</version>
-     <scope>compile</scope>
 </dependency>
 ```
 ```
