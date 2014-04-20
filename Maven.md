@@ -1,4 +1,4 @@
-The maven repository can be accessed by adding the dependency and repo to your pom:
+The maven repository can be accessed by adding the dependency:
 
 ```
 <dependency>
