@@ -1,1 +1,0 @@
-[Maven](https://github.com/billf5293/javampd/wiki/Maven)
